@@ -1,0 +1,9 @@
+# Notebook 01 (feature extraction, GPU recommended)
+torch
+torchvision
+# Notebook 02 (demo, CPU is enough)
+numpy
+matplotlib
+pandas
+scipy
+ipywidgets
